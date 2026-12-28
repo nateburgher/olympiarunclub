@@ -9,6 +9,14 @@
 <meta property="og:title" content="Olympia Run Club">
 <meta property="og:description" content="Free Sunday morning run club in downtown Olympia. 2, 3, 4 or 5 mile routes. Every pace. Run together. Coffee after.">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Olympia Run Club">
+<meta property="og:url" content="https://olympiarunclub.com/">
+<meta property="og:image" content="https://olympiarunclub.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olympia Run Club emblem over an aerial photo of the Capitol and Capitol Lake, with the words Run together. Coffee after.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://olympiarunclub.com/">
 <link rel="icon" type="image/png" href="badge.png">
 <link rel="preload" as="image" href="hero-1.webp" media="(min-aspect-ratio:4/5)">
 <link rel="preload" as="image" href="hero-1-p.webp" media="(max-aspect-ratio:4/5)">
@@ -235,11 +243,12 @@ a{color:var(--gold);text-decoration:none}
 
 <style>
 .details{background:var(--surface);border-block:1px solid var(--line)}
-.dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0}
+.dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:0}
 .dl div{background:#1B342C;border:1px solid var(--line);border-radius:16px;padding:22px 26px;transition:border-color .3s,transform .4s var(--out)}
 .dl div:hover{border-color:rgba(217,165,91,.3);transform:translateY(-3px)}
 .dl dt{font:700 13px/1 "Barlow Condensed";letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
 .dl dd{margin:0;font-size:16.5px}
+@media(max-width:860px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}.dl div:last-child:nth-child(odd){grid-column:1/-1}}
 @media(max-width:600px){.dl{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="sec details">
@@ -249,10 +258,13 @@ a{color:var(--gold);text-decoration:none}
     <dl class="dl">
       <div class="reveal" style="--d:0"><dt>When</dt><dd>Every Sunday at 7:30 AM</dd></div>
       <div class="reveal" style="--d:1"><dt>Where</dt><dd>Ember Goods, 422 Washington St SE, downtown Olympia</dd></div>
-      <div class="reveal" style="--d:0"><dt>Cost</dt><dd>Free.</dd></div>
-      <div class="reveal" style="--d:1"><dt>Pace</dt><dd>Yours. No set pace. Walk part of it if you want.</dd></div>
-      <div class="reveal" style="--d:0"><dt>What to bring</dt><dd>Shoes and yourself. A friend if you've got one.</dd></div>
-      <div class="reveal" style="--d:1"><dt>Weather</dt><dd>Rain or shine. This is Olympia.</dd></div>
+      <div class="reveal" style="--d:2"><dt>Cost</dt><dd>Free.</dd></div>
+      <div class="reveal" style="--d:0"><dt>Pace</dt><dd>Yours. No set pace. Walk part of it if you want.</dd></div>
+      <div class="reveal" style="--d:1"><dt>Parking</dt><dd>Street parking is free on Sundays. Park anywhere you like.</dd></div>
+      <div class="reveal" style="--d:2"><dt>Restrooms</dt><dd>No restroom before the run. Ember Goods opens at 8 AM and has one.</dd></div>
+      <div class="reveal" style="--d:0"><dt>Strollers</dt><dd>Strollers are welcome.</dd></div>
+      <div class="reveal" style="--d:1"><dt>What to bring</dt><dd>Shoes and yourself. A friend if you've got one.</dd></div>
+      <div class="reveal" style="--d:2"><dt>Weather</dt><dd>Rain or shine. This is Olympia.</dd></div>
     </dl>
   </div>
 </section>
